@@ -1,0 +1,38 @@
+"[
+  {
+    ""acao"": ""copiar_colar"",
+    ""origem"": ""AL:AV"",
+    ""destino"": ""AO""
+  },
+  {
+    ""acao"": ""excluir_coluna"",
+    ""coluna"": ""AK""
+  },
+  {
+    ""acao"": ""copiar_colar"",
+    ""origem"": ""AJ"",
+    ""destino"": ""AM""
+  },
+  {
+    ""acao"": ""excluir_coluna"",
+    ""coluna"": ""AE:AF""
+  },
+  {
+    ""acao"": ""copiar_colar"",
+    ""origem"": ""M"",
+    ""destino"": ""AH""
+  },
+  {
+    ""acao"": ""excluir_coluna"",
+    ""coluna"": ""M""
+  },
+  {
+    ""acao"": ""copiar_colar"",
+    ""origem"": ""D:E"",
+    ""destino"": ""AH""
+  },
+  {
+    ""acao"": ""excluir_coluna"",
+    ""coluna"": ""D:E""
+  }
+]"
